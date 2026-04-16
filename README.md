@@ -15,7 +15,7 @@ Users can interact with the pet using buttons that change its happiness and weig
 
 ## Live Site
 
-https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+https://patrickbaboop.github.io/project2/
 
 ## Author
 
